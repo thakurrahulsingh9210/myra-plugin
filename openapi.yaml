@@ -1,0 +1,19 @@
+openapi: 3.0.1
+info:
+  title: MYRA Assistant API
+  version: 1.0.0
+
+paths:
+  /search:
+    get:
+      summary: Search tool
+      operationId: searchTool
+      parameters:
+        - name: query
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Search results
