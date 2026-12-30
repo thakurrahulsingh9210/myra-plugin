@@ -2,7 +2,8 @@ openapi: 3.0.1
 info:
   title: MYRA Assistant API
   version: 1.0.0
-
+servers:
+  - url: https://myra-plugin.vercel.app
 paths:
   /search:
     get:
@@ -17,3 +18,25 @@ paths:
       responses:
         "200":
           description: Search results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  query:
+                    type: string
+                  count:
+                    type: integer
+                  results:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        title:
+                          type: string
+                        snippet:
+                          type: string
+                        url:
+                          type: string
+        "400":
+          description: Missing query parameter

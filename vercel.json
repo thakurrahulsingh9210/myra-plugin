@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/.well-known/ai-plugin.json", "destination": "/ai-plugin.json" },
+    { "source": "/search", "destination": "/api/search" }
+  ],
+  "headers": [
+    {
+      "source": "/(ai-plugin\\.json|\\.well-known/ai-plugin\\.json|openapi\\.yaml)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
