@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MYRA Assistant Universal Plugin</title>
+  <title>MYRA All-Connectors Vercel MCP Gateway</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; background: #0b0f19; color: #e5e7eb; line-height: 1.6; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 820px; margin: 48px auto; padding: 0 20px; background: #0b0f19; color: #e5e7eb; line-height: 1.6; }
     h1 { color: #38bdf8; margin-bottom: 8px; }
     h2 { color: #f8fafc; font-size: 1.05rem; margin-top: 0; }
     a { color: #38bdf8; }
@@ -15,27 +15,21 @@
   </style>
 </head>
 <body>
-  <h1>MYRA Assistant Universal Plugin</h1>
-  <p>Universal MCP, Claude Code, ChatGPT, and MYRA Android plugin hosted on Vercel.</p>
+  <h1>MYRA All-Connectors Vercel MCP Gateway</h1>
+  <p>Unified Streamable HTTP MCP gateway on Vercel for <strong>GitHub</strong>, <strong>Google Calendar</strong>, <strong>Google Drive</strong>, <strong>Slack</strong>, <strong>Notion</strong>, and <strong>Deep Research</strong> ? compatible with ChatGPT, Claude Code, Antigravity, and MYRA Android.</p>
   <div class="card">
     <h2>Live Endpoints</h2>
     <ul>
-      <li><strong>MCP Server (Streamable HTTP):</strong> <a href="/mcp">/mcp</a></li>
-      <li><strong>ChatGPT Manifest:</strong> <a href="/.well-known/ai-plugin.json">/.well-known/ai-plugin.json</a> (<a href="/ai-plugin.json">/ai-plugin.json</a>)</li>
+      <li><strong>MCP Server:</strong> <a href="/mcp">/mcp</a></li>
+      <li><strong>OAuth 2.1 Protected Resource Metadata (RFC 9728):</strong> <a href="/.well-known/oauth-protected-resource">/.well-known/oauth-protected-resource</a></li>
+      <li><strong>ChatGPT Manifest:</strong> <a href="/.well-known/ai-plugin.json">/.well-known/ai-plugin.json</a></li>
       <li><strong>OpenAPI Spec:</strong> <a href="/openapi.yaml">/openapi.yaml</a></li>
       <li><strong>REST Search:</strong> <a href="/search?query=MYRA">/search?query=MYRA</a></li>
     </ul>
   </div>
   <div class="card">
-    <h2>Claude Code / Antigravity MCP Config</h2>
-    <pre>{
-  "mcpServers": {
-    "myra-plugin": {
-      "type": "http",
-      "url": "https://myra-plugin.vercel.app/mcp"
-    }
-  }
-}</pre>
+    <h2>Claude Code / ChatGPT / Antigravity Setup</h2>
+    <pre>claude mcp add --transport http myra-connectors https://myra-plugin.vercel.app/mcp</pre>
   </div>
 </body>
 </html>

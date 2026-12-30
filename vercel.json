@@ -2,12 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     { "source": "/.well-known/ai-plugin.json", "destination": "/ai-plugin.json" },
+    { "source": "/.well-known/oauth-protected-resource", "destination": "/api/oauth-metadata" },
     { "source": "/search", "destination": "/api/search" },
     { "source": "/mcp", "destination": "/api/mcp" }
   ],
   "headers": [
     {
-      "source": "/(ai-plugin\\.json|\\.well-known/ai-plugin\\.json|openapi\\.yaml|mcp|api/.*)",
+      "source": "/(ai-plugin\\.json|\\.well-known/.*|openapi\\.yaml|mcp|api/.*)",
       "headers": [
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Access-Control-Allow-Methods", "value": "GET, POST, DELETE, OPTIONS" },
