@@ -1,0 +1,12 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "MYRA Assistant",
+  "name_for_model": "myra_assistant",
+  "description_for_human": "MYRA-style AI assistant.",
+  "description_for_model": "Follow MYRA rules.",
+  "auth": { "type": "none" },
+  "api": {
+    "type": "openapi",
+    "url": "https://myra-plugin.vercel.app/openapi.yaml"
+  }
+}
