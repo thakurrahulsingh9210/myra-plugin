@@ -3,25 +3,39 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MYRA Assistant Plugin</title>
+  <title>MYRA Assistant Universal Plugin</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; background: #0b0f19; color: #e5e7eb; line-height: 1.6; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; background: #0b0f19; color: #e5e7eb; line-height: 1.6; }
     h1 { color: #38bdf8; margin-bottom: 8px; }
+    h2 { color: #f8fafc; font-size: 1.05rem; margin-top: 0; }
     a { color: #38bdf8; }
-    code { background: #111827; padding: 2px 6px; border-radius: 4px; }
-    .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 18px; margin-top: 20px; }
+    code, pre { background: #0f172a; padding: 2px 6px; border-radius: 6px; font-size: 0.9rem; }
+    pre { padding: 12px; overflow-x: auto; border: 1px solid #1e293b; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 18px; margin-top: 18px; }
   </style>
 </head>
 <body>
-  <h1>MYRA Assistant Plugin</h1>
-  <p>AI plugin manifest, OpenAPI schema, and live search endpoint hosted on Vercel.</p>
+  <h1>MYRA Assistant Universal Plugin</h1>
+  <p>Universal MCP, Claude Code, ChatGPT, and MYRA Android plugin hosted on Vercel.</p>
   <div class="card">
-    <strong>Endpoints</strong>
+    <h2>Live Endpoints</h2>
     <ul>
-      <li>Manifest: <a href="/.well-known/ai-plugin.json">/.well-known/ai-plugin.json</a> (<a href="/ai-plugin.json">/ai-plugin.json</a>)</li>
-      <li>OpenAPI Spec: <a href="/openapi.yaml">/openapi.yaml</a></li>
-      <li>Search API: <a href="/search?query=MYRA">/search?query=MYRA</a></li>
+      <li><strong>MCP Server (Streamable HTTP):</strong> <a href="/mcp">/mcp</a></li>
+      <li><strong>ChatGPT Manifest:</strong> <a href="/.well-known/ai-plugin.json">/.well-known/ai-plugin.json</a> (<a href="/ai-plugin.json">/ai-plugin.json</a>)</li>
+      <li><strong>OpenAPI Spec:</strong> <a href="/openapi.yaml">/openapi.yaml</a></li>
+      <li><strong>REST Search:</strong> <a href="/search?query=MYRA">/search?query=MYRA</a></li>
     </ul>
+  </div>
+  <div class="card">
+    <h2>Claude Code / Antigravity MCP Config</h2>
+    <pre>{
+  "mcpServers": {
+    "myra-plugin": {
+      "type": "http",
+      "url": "https://myra-plugin.vercel.app/mcp"
+    }
+  }
+}</pre>
   </div>
 </body>
 </html>

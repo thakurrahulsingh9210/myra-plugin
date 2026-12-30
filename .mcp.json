@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myra-plugin": {
+      "type": "http",
+      "url": "https://myra-plugin.vercel.app/mcp"
+    }
+  }
+}

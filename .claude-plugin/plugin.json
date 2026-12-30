@@ -1,0 +1,13 @@
+{
+  "name": "myra-plugin",
+  "description": "MYRA AI Assistant universal plugin for MCP search, multi-source deep research, and OpenAPI actions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rahul Singh",
+    "url": "https://github.com/thakurrahulsingh9210/myra-plugin"
+  },
+  "homepage": "https://myra-plugin.vercel.app",
+  "repository": "https://github.com/thakurrahulsingh9210/myra-plugin",
+  "license": "MIT",
+  "keywords": ["myra", "mcp", "deep-research", "search", "chatgpt", "claude-code"]
+}

@@ -2,13 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     { "source": "/.well-known/ai-plugin.json", "destination": "/ai-plugin.json" },
-    { "source": "/search", "destination": "/api/search" }
+    { "source": "/search", "destination": "/api/search" },
+    { "source": "/mcp", "destination": "/api/mcp" }
   ],
   "headers": [
     {
-      "source": "/(ai-plugin\\.json|\\.well-known/ai-plugin\\.json|openapi\\.yaml)",
+      "source": "/(ai-plugin\\.json|\\.well-known/ai-plugin\\.json|openapi\\.yaml|mcp|api/.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, DELETE, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, Mcp-Session-Id, MCP-Protocol-Version, Accept" },
+        { "key": "Access-Control-Expose-Headers", "value": "Mcp-Session-Id" }
       ]
     }
   ]

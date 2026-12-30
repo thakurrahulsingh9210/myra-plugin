@@ -1,0 +1,15 @@
+{
+  "name": "myra-plugin",
+  "displayName": "MYRA Assistant",
+  "version": "1.0.0",
+  "description": "MYRA AI Assistant MCP server and Deep Research skill for Claude Code, ChatGPT, Antigravity, and MYRA Android.",
+  "category": "Productivity & Research",
+  "keywords": ["myra", "mcp", "deep-research", "search"],
+  "author": {
+    "name": "Rahul Singh",
+    "url": "https://github.com/thakurrahulsingh9210/myra-plugin"
+  },
+  "homepage": "https://myra-plugin.vercel.app",
+  "repository": "https://github.com/thakurrahulsingh9210/myra-plugin",
+  "license": "MIT"
+}
